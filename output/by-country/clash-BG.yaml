@@ -5,16 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇬 保加利亚 (Bulgaria) 01 - xiaohe
-  server: 213.171.26.214
-  port: 80
+  server: 82.22.99.6
+  port: 11371
   udp: true
-  type: vless
-  uuid: 2b13caf5-073d-4e98-8026-0c613ad6324e
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: de.drom-buy.help
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select

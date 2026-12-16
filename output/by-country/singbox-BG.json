@@ -4,24 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 01 - xiaohe",
-      "server": "213.171.26.214",
-      "server_port": 80,
-      "uuid": "2b13caf5-073d-4e98-8026-0c613ad6324e",
-      "flow": "xtls-rprx-vision",
+      "server": "82.22.99.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "de.drom-buy.help",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
