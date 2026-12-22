@@ -23,7 +23,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
-  server: 158.173.198.15
+  server: 158.173.198.6
   port: 11371
   udp: true
   type: vmess
@@ -45,7 +45,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
-  server: 158.173.198.6
+  server: 158.173.198.15
   port: 11371
   udp: true
   type: vmess
