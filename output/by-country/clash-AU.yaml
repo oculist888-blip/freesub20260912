@@ -30,17 +30,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
-  server: 159.13.55.48
-  port: 20000
+  server: 158.173.18.8
+  port: 1270
   udp: true
-  type: hysteria2
-  password: b42d90fa667942aebc734d60
-  sni: hy2-au2.whuiy.xyz
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  obfs: salamander
-  obfs-password: b42d90fa667942aebc734d60
 - name: 🇦🇺 澳大利亚 (Australia) 05 - xiaohe
-  server: 104.25.240.209
+  server: 173.245.49.24
   port: 443
   udp: true
   type: vless
@@ -55,16 +56,15 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
 - name: 🇦🇺 澳大利亚 (Australia) 06 - xiaohe
-  server: 158.173.18.8
-  port: 1270
+  server: 159.13.55.48
+  port: 20000
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
+  type: hysteria2
+  password: b42d90fa667942aebc734d60
+  sni: hy2-au2.whuiy.xyz
   skip-cert-verify: false
+  obfs: salamander
+  obfs-password: b42d90fa667942aebc734d60
 proxy-groups:
 - name: PROXIES
   type: select
